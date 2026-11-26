@@ -1,0 +1,10 @@
+{
+  "name": "z4bct",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Z4BCT BTC intelligence and Polymarket dashboard",
+  "type": "module",
+  "scripts": {"start":"node src/server.js", "dev":"node --watch src/server.js"},
+  "engines": {"node": ">=24"},
+  "dependencies": {"@polymarket/client":"^0.20.1", "dotenv":"^16.4.7", "viem":"^2.46.3", "express":"^4.21.2"}
+}
