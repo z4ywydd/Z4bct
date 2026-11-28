@@ -1,0 +1,259 @@
+
+# Z4BCT — MASTER DEVELOPMENT BLUEPRINT
+
+## PROJECT OBJECTIVE
+
+Build Z4BCT into a premium Bitcoin intelligence and trading terminal.
+
+Use the supplied Xvantage screenshots strictly as visual and feature references. Create original branding, code, calculations, interface components and trading logic.
+
+IMPORTANT:
+- Inspect the entire existing repository before making changes.
+- Preserve all working backend functionality.
+- Do not delete or replace existing API integrations.
+- Do not create duplicate project files unnecessarily.
+- Do not use simulated information while labeling it LIVE.
+- Do not expose API keys or secrets in frontend code.
+- Do not activate live trading without explicit user authorization.
+
+## 1. DESIGN AND USER EXPERIENCE
+
+Create a professional dark trading terminal.
+
+Design requirements:
+- Premium black and charcoal interface.
+- Clean typography and readable market data.
+- Professional green and red market indicators.
+- Responsive desktop and mobile layouts.
+- Collapsible navigation.
+- Consistent spacing and component styling.
+- Fast-loading dashboard.
+- Avoid unnecessary decorative cards and clutter.
+
+## 2. MAIN DASHBOARD
+
+Create these sections:
+
+### Market Overview
+- BTC/USD live price.
+- 24-hour percentage change.
+- Market volume.
+- Buy volume.
+- Sell volume.
+- Market volatility.
+- Current trading session.
+
+### Market Pressure Engine
+Inspired by the Tug of War screen in the reference screenshots.
+
+Display:
+- UP versus DOWN pressure.
+- Buyer versus seller volume.
+- Buy/sell volume difference.
+- Exchange-level buying and selling activity.
+- Volume comparison.
+- Liquidation pressure.
+- Data source and last update time.
+
+Calculate market pressure from actual available data. Clearly distinguish observed volume from estimated sentiment.
+
+### Bitcoin Chart
+- Interactive candlestick chart.
+- 5-minute timeframe.
+- 15-minute timeframe.
+- Additional timeframes where supported.
+- Live price updates.
+- Buy and sell volume bars.
+- Moving averages.
+- Support and resistance.
+- Price target / line-to-beat.
+- Indicator controls.
+
+### BTC Forecast Engine
+Generate original directional analysis using:
+- Trend structure.
+- Momentum.
+- Volume.
+- Order book imbalance.
+- Volatility.
+- Liquidation data.
+- Relevant market context.
+
+Display:
+- Directional bias.
+- Confidence score.
+- Entry considerations.
+- Invalidation level.
+- Risk/reward.
+- Forecast timestamp.
+
+Never claim a forecast is guaranteed.
+
+## 3. WHALE INTELLIGENCE
+
+Create a dedicated whale monitoring panel.
+
+Include:
+- Large BTC transactions.
+- Wallet activity where supported.
+- Exchange inflows and outflows.
+- Transaction value.
+- Transaction timestamp.
+- Available wallet attribution.
+- Data provider.
+
+Use existing Arkham or Bitquery integrations if present and functional. Do not invent wallet identities.
+
+## 4. ORDER BOOK AND MARKET FLOW
+
+Display:
+- Bid and ask depth.
+- Buy/sell imbalance.
+- Spread.
+- Liquidity levels.
+- Large orders.
+- Volume changes.
+- Exchange comparisons.
+
+Use real exchange feeds where configured.
+
+## 5. LIQUIDATION AND FUTURES INTELLIGENCE
+
+Include:
+- Long liquidation activity.
+- Short liquidation activity.
+- Funding rates.
+- Open interest.
+- Liquidation clusters.
+- Futures volume.
+- Liquidation pressure.
+
+Clearly label missing data rather than manufacturing values.
+
+## 6. POLYMARKET INTEGRATION
+
+Preserve the existing Polymarket integration if available.
+
+Include:
+- Relevant BTC prediction markets.
+- YES/NO pricing.
+- Market probability.
+- Market volume.
+- Liquidity.
+- Price movement.
+- Market links.
+- Execution status.
+
+Keep execution guarded. Never expose private API credentials in the browser.
+
+## 7. SIGNAL ENGINE
+
+Develop an original Z4BCT signal system.
+
+Include:
+- BUY signals.
+- SELL signals.
+- NEUTRAL signals.
+- Signal confidence.
+- Entry price.
+- Stop loss.
+- Targets.
+- Risk/reward.
+- Signal timestamp.
+- Reason for signal.
+
+Record signals and track their actual outcomes.
+
+## 8. SIGNAL HISTORY AND PERFORMANCE
+
+Create a historical performance section.
+
+Track:
+- Total predictions.
+- Correct predictions.
+- Incorrect predictions.
+- Accuracy percentage.
+- Average return where measurable.
+- Winning and losing streaks.
+- Performance by timeframe.
+
+Do not include unverified backtested results as real performance.
+
+## 9. TRADING EXECUTION
+
+Preserve existing trading infrastructure.
+
+Support paper trading and guarded live trading.
+
+Include:
+- Buy and sell order interface.
+- Market and limit orders where supported.
+- Order amount.
+- Available balance.
+- Order status.
+- Open orders.
+- Order history.
+- Risk controls.
+- Position sizing.
+
+Live execution must remain DISABLED by default until account connection, permissions, order validation and safety checks are tested.
+
+Never store private keys or secrets in frontend code.
+
+## 10. NAVIGATION
+
+Create these primary navigation sections:
+
+1. Overview
+2. BTC Charts
+3. Market Pressure
+4. AI Signals
+5. Whale Intelligence
+6. Order Book
+7. Liquidations
+8. Polymarket
+9. Trading
+10. Signal History
+11. Settings
+
+## 11. TECHNICAL REQUIREMENTS
+
+First inspect the existing repository, package.json, server.js, frontend structure, APIs and configuration.
+
+Use the existing framework and architecture wherever possible.
+
+Requirements:
+- Reusable components.
+- Clean separation of frontend and backend.
+- Validated API responses.
+- Loading and error states.
+- WebSocket updates where supported.
+- Secure environment variables.
+- Responsive layouts.
+- No broken navigation.
+- No fake live data.
+- No unnecessary dependencies.
+
+## 12. TESTING
+
+Before completion:
+- Verify the application starts.
+- Check all primary navigation routes.
+- Check chart rendering.
+- Check mobile responsiveness.
+- Check API connections.
+- Verify data timestamps.
+- Test signal calculations.
+- Test paper trading.
+- Verify that live orders remain guarded.
+- Fix compilation and runtime errors.
+
+## FINAL PRIORITY
+
+Deliver a working, polished Z4BCT Bitcoin trading platform.
+
+Prioritize the dashboard, real BTC market data, charts, market pressure, buy/sell volume and signal engine first.
+
+Preserve existing working functionality. Do not merely create a visual mockup. Implement working functionality wherever the existing infrastructure and credentials permit it.
+
+At the end, provide a report identifying completed features, unavailable integrations, outstanding errors and the steps needed to enable live trading safely.
